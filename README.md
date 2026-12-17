@@ -14,11 +14,11 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/anaferreirabezerra">
-<img src="https://img.shields.io/badge/LinkedIn-Ana%20Ferreira-E0527A?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Ana%20Ferreira-E0527A?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:ani.fb95@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contactarme-30363D?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contactarme-30363D?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
@@ -30,7 +30,7 @@
 <div align="center">
 
 <a href="https://github.com/Ana-FB">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ana-FB&layout=compact&langs_count=6&theme=transparent&title_color=E0527A&text_color=C9D1D9&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ana-FB&layout=compact&langs_count=6&theme=transparent&title_color=E0527A&text_color=C9D1D9&hide_border=true"/>
 </a>
 
 </div>
