@@ -8,7 +8,6 @@
 </div>
 
 ---
-
 <h2 align="center">📬 Contacto</h2>
 
 <div align="center">
@@ -24,7 +23,6 @@
 </div>
 
 ---
-
 <h2 align="center">📊 Estadísticas de GitHub</h2>
 
 <div align="center">
@@ -40,10 +38,8 @@
 </div>
 
 ---
-
 <div align="center">
 
 *Siempre aprendiendo. Siempre mejorando.* 🌸
 
 </div>
-
