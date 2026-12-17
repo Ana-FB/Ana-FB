@@ -8,6 +8,7 @@
 </div>
 
 ---
+
 <h2 align="center">📬 Contacto</h2>
 
 <div align="center">
@@ -23,23 +24,26 @@
 </div>
 
 ---
+
 <h2 align="center">📊 Estadísticas de GitHub</h2>
 
 <div align="center">
 
 <a href="https://github.com/Ana-FB">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ana-FB&show_icons=true&hide=commits&theme=transparent&title_color=E0527A&icon_color=E0527A&text_color=C9D1D9&border_color=30363D&hide_border=true&include_all_commits=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ana-FB&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&title_color=E0527A&icon_color=E0527A&text_color=C9D1D9&hide_border=true" />
 </a>
 
 <a href="https://github.com/Ana-FB">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ana-FB&layout=compact&langs_count=6&theme=transparent&title_color=E0527A&text_color=C9D1D9&border_color=30363D&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ana-FB&layout=compact&langs_count=6&theme=transparent&title_color=E0527A&text_color=C9D1D9&hide_border=true" />
 </a>
 
 </div>
 
 ---
+
 <div align="center">
 
 *Siempre aprendiendo. Siempre mejorando.* 🌸
 
 </div>
+
